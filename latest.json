@@ -1,7 +1,7 @@
 {
-  "version": "1.4",
-  "notes": "Один файл для всех телефонов: приложение само подстраивается под марку, модель и версию Android",
-  "apk": "apk/Kotopogoda-1.4.apk",
-  "samsung": "apk/Kotopogoda-1.4.apk",
-  "redmi": "apk/Kotopogoda-1.4.apk"
+  "version": "1.5",
+  "notes": "Прогноз на 7 дней вперёд от сегодняшнего дня прямо в приложении",
+  "apk": "apk/Kotopogoda-1.5.apk",
+  "samsung": "apk/Kotopogoda-1.5.apk",
+  "redmi": "apk/Kotopogoda-1.5.apk"
 }
