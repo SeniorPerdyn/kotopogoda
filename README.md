@@ -4,9 +4,9 @@ Android-виджет с котиком, который реагирует на �
 
 ## Как скачать
 
-Откройте раздел **Releases** справа (или [последнюю версию](https://github.com/SeniorPerdyn/kotopogoda/releases/latest)) и скачайте файл:
+Последняя версия — **1.3**:
 
-- `Kotopogoda-X.Y.apk` — для Samsung и других телефонов
-- `Kotopogoda-Redmi-X.Y.apk` — для Xiaomi / Redmi
+- [Kotopogoda-1.3.apk](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/apk/Kotopogoda-1.3.apk) — для Samsung и других телефонов
+- [Kotopogoda-Redmi-1.3.apk](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/apk/Kotopogoda-Redmi-1.3.apk) — для Xiaomi / Redmi
 
 Начиная с версии 1.3 приложение само сообщает о новой версии: вверху меню появляется кнопка «Обновить».
