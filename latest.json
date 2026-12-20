@@ -1,6 +1,7 @@
 {
-  "version": "1.3",
-  "notes": "Встроенные обновления, небо утром, днём, вечером и ночью, сообщение в 7:00, размер 4×4 с прогнозом, выбор окраса котика",
-  "samsung": "apk/Kotopogoda-1.3.apk",
-  "redmi": "apk/Kotopogoda-Redmi-1.3.apk"
+  "version": "1.4",
+  "notes": "Один файл для всех телефонов: приложение само подстраивается под марку, модель и версию Android",
+  "apk": "apk/Kotopogoda-1.4.apk",
+  "samsung": "apk/Kotopogoda-1.4.apk",
+  "redmi": "apk/Kotopogoda-1.4.apk"
 }
