@@ -1,7 +1,7 @@
 {
-  "version": "2.3",
-  "notes": "Исправлен вылет при запуске на Android 16, японский котик, погода каждые 30 минут",
-  "apk": "apk/Kotopogoda-2.3.apk",
-  "samsung": "apk/Kotopogoda-2.3.apk",
-  "redmi": "apk/Kotopogoda-2.3.apk"
+  "version": "2.4",
+  "notes": "Кнопки геопозиции работают на Android 16: показывают, что уже разрешено, и ведут в настройки, если нужно",
+  "apk": "apk/Kotopogoda-2.4.apk",
+  "samsung": "apk/Kotopogoda-2.4.apk",
+  "redmi": "apk/Kotopogoda-2.4.apk"
 }
