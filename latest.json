@@ -1,7 +1,7 @@
 {
-  "version": "2.0",
-  "notes": "Погода обновляется сама каждые 30 минут и при открытии, исправлены вылеты, плавный котик в приложении",
-  "apk": "apk/Kotopogoda-2.0.apk",
-  "samsung": "apk/Kotopogoda-2.0.apk",
-  "redmi": "apk/Kotopogoda-2.0.apk"
+  "version": "2.1",
+  "notes": "Новый котик в японском стиле: большие глаза, аниме-эмоции и одежда по погоде",
+  "apk": "apk/Kotopogoda-2.1.apk",
+  "samsung": "apk/Kotopogoda-2.1.apk",
+  "redmi": "apk/Kotopogoda-2.1.apk"
 }
