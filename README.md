@@ -4,8 +4,12 @@ Android-виджет с котиком, который реагирует на �
 
 ## Как скачать
 
-Последняя версия — **1.5**, один файл для всех телефонов (Samsung, Xiaomi/Redmi и других):
+Последняя версия — **1.6**, один файл для всех телефонов (Samsung, Xiaomi/Redmi и других):
 
-- [Kotopogoda-1.5.apk](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/apk/Kotopogoda-1.5.apk)
+- [Kotopogoda-1.6.apk](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/apk/Kotopogoda-1.6.apk)
 
 Начиная с версии 1.3 приложение само сообщает о новой версии: вверху меню появляется кнопка «Обновить».
+
+## Иконки
+
+Иконки погоды — [Meteocons](https://github.com/basmilius/weather-icons) от Bas Milius, лицензия MIT (см. `LICENSE-Meteocons.txt`).

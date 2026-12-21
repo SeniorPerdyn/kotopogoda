@@ -1,7 +1,7 @@
 {
-  "version": "1.5",
-  "notes": "Прогноз на 7 дней вперёд от сегодняшнего дня прямо в приложении",
-  "apk": "apk/Kotopogoda-1.5.apk",
-  "samsung": "apk/Kotopogoda-1.5.apk",
-  "redmi": "apk/Kotopogoda-1.5.apk"
+  "version": "1.6",
+  "notes": "Новые красивые значки погоды в прогнозе на неделю, по часам и в утреннем сообщении",
+  "apk": "apk/Kotopogoda-1.6.apk",
+  "samsung": "apk/Kotopogoda-1.6.apk",
+  "redmi": "apk/Kotopogoda-1.6.apk"
 }
