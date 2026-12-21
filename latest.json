@@ -1,7 +1,7 @@
 {
-  "version": "1.9",
-  "notes": "Новый пушистый котик с мультяшной мордочкой, одежда на все сезоны, реалистичные фоны и туман, настоящее мяу при нажатии",
-  "apk": "apk/Kotopogoda-1.9.apk",
-  "samsung": "apk/Kotopogoda-1.9.apk",
-  "redmi": "apk/Kotopogoda-1.9.apk"
+  "version": "2.0",
+  "notes": "Погода обновляется сама каждые 30 минут и при открытии, исправлены вылеты, плавный котик в приложении",
+  "apk": "apk/Kotopogoda-2.0.apk",
+  "samsung": "apk/Kotopogoda-2.0.apk",
+  "redmi": "apk/Kotopogoda-2.0.apk"
 }
