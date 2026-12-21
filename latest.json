@@ -1,7 +1,7 @@
 {
-  "version": "2.1",
-  "notes": "Новый котик в японском стиле: большие глаза, аниме-эмоции и одежда по погоде",
-  "apk": "apk/Kotopogoda-2.1.apk",
-  "samsung": "apk/Kotopogoda-2.1.apk",
-  "redmi": "apk/Kotopogoda-2.1.apk"
+  "version": "2.2",
+  "notes": "Если приложение споткнётся, покажет текст ошибки, который можно отправить",
+  "apk": "apk/Kotopogoda-2.2.apk",
+  "samsung": "apk/Kotopogoda-2.2.apk",
+  "redmi": "apk/Kotopogoda-2.2.apk"
 }
