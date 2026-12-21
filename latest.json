@@ -1,7 +1,7 @@
 {
-  "version": "2.2",
-  "notes": "Если приложение споткнётся, покажет текст ошибки, который можно отправить",
-  "apk": "apk/Kotopogoda-2.2.apk",
-  "samsung": "apk/Kotopogoda-2.2.apk",
-  "redmi": "apk/Kotopogoda-2.2.apk"
+  "version": "2.3",
+  "notes": "Исправлен вылет при запуске на Android 16, японский котик, погода каждые 30 минут",
+  "apk": "apk/Kotopogoda-2.3.apk",
+  "samsung": "apk/Kotopogoda-2.3.apk",
+  "redmi": "apk/Kotopogoda-2.3.apk"
 }
