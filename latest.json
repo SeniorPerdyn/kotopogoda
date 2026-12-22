@@ -1,7 +1,7 @@
 {
-  "version": "2.9",
-  "notes": "При запуске котик объясняет, что ему нужно, и по очереди просит все разрешения одной кнопкой",
-  "apk": "apk/Kotopogoda-2.9.apk",
-  "samsung": "apk/Kotopogoda-2.9.apk",
-  "redmi": "apk/Kotopogoda-2.9.apk"
+  "version": "3.0",
+  "notes": "Живой фон: плывут облака, идёт дождь и снег, мерцают звёзды. Новый экран «Настройки» с переключателями",
+  "apk": "apk/Kotopogoda-3.0.apk",
+  "samsung": "apk/Kotopogoda-3.0.apk",
+  "redmi": "apk/Kotopogoda-3.0.apk"
 }
