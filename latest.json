@@ -1,7 +1,7 @@
 {
-  "version": "2.5",
-  "notes": "О новых версиях приходит уведомление, обновиться можно даже если приложение не открывается; надёжнее установка на Samsung",
-  "apk": "apk/Kotopogoda-2.5.apk",
-  "samsung": "apk/Kotopogoda-2.5.apk",
-  "redmi": "apk/Kotopogoda-2.5.apk"
+  "version": "2.6",
+  "notes": "Название города определяется надёжнее: больше не пишет «Здесь» вместо города",
+  "apk": "apk/Kotopogoda-2.6.apk",
+  "samsung": "apk/Kotopogoda-2.6.apk",
+  "redmi": "apk/Kotopogoda-2.6.apk"
 }
