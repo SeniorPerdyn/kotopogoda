@@ -1,7 +1,7 @@
 {
-  "version": "2.6",
-  "notes": "Название города определяется надёжнее: больше не пишет «Здесь» вместо города",
-  "apk": "apk/Kotopogoda-2.6.apk",
-  "samsung": "apk/Kotopogoda-2.6.apk",
-  "redmi": "apk/Kotopogoda-2.6.apk"
+  "version": "2.7",
+  "notes": "Город вместо «Здесь»: название подтягивается и для уже сохранённого места",
+  "apk": "apk/Kotopogoda-2.7.apk",
+  "samsung": "apk/Kotopogoda-2.7.apk",
+  "redmi": "apk/Kotopogoda-2.7.apk"
 }
