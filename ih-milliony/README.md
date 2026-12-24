@@ -2,7 +2,7 @@
 
 Тёмные колдуны против толп орков: игра для Android в духе Vampire Survivors.
 
-Последняя версия: **0.5.1, билд 6** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/ih-milliony/Ih-milliony-0.5.1-build6.apk)
+Последняя версия: **0.6, билд 7** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/ih-milliony/Ih-milliony-0.6-build7.apk)
 
 Прошлые версии лежат в папке `backup`.
 
