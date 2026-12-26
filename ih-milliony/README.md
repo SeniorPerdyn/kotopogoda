@@ -2,7 +2,7 @@
 
 Тёмные герои против толп орков: игра для Android в духе Vampire Survivors.
 
-Последняя версия: **0.7, билд 9** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/ih-milliony/Ih-milliony-0.7-build9.apk)
+Последняя версия: **0.8, билд 11** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/ih-milliony/Ih-milliony-0.8-build11.apk)
 
 Прошлые версии лежат в папке `backup`.
 
