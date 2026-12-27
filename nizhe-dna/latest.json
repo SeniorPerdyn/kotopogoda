@@ -1,8 +1,8 @@
 {
- "version": "0.1",
- "build": 1,
- "file": "Nizhe-dna-0.1-build1.apk",
+ "version": "0.1.1",
+ "build": 2,
+ "file": "Nizhe-dna-0.1.1-build2.apk",
  "size": 8528619,
- "sha256": "2360d2fa16406575496db087abdd91a46d5ebe4b1f730831a3953f7eb3328ec7",
- "notes": "Первая версия"
+ "sha256": "a21fcec67732234c15cd15424e2d21a993471a3f3cd487c34dfaf80caab45c93",
+ "notes": "Заряды ровно кружат с «Водоворотом», исправлены возвратный трос и самонаведение."
 }

@@ -2,7 +2,9 @@
 
 Игра для Android: водолаз спускается по затонувшим отсекам, стреляет, собирает находки и складывает их в сборки. Каждый забег карта новая.
 
-Последняя версия: **0.1, билд 1** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/nizhe-dna/Nizhe-dna-0.1-build1.apk)
+Последняя версия: **0.1.1, билд 2** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/nizhe-dna/Nizhe-dna-0.1.1-build2.apk)
+
+Прошлые версии лежат в папке `backup`.
 
 Музыка: umplix, some-weirdo, Cleyton Kauffman, Paul Wortmann, Juhani Junkala, emmama (OpenGameArt, CC0).
 
