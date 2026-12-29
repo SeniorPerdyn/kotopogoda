@@ -2,7 +2,7 @@
 
 Уютная игра для Android про ремонт по заказам: мыть, красить, клеить обои, класть плитку и обставлять квартиры, а на заработанное обустраивать свой дом.
 
-Последняя версия: **0.4, билд 7** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/do-i-posle/Do-i-posle-0.4-build7.apk)
+Последняя версия: **0.5, билд 8** — [скачать](https://raw.githubusercontent.com/SeniorPerdyn/kotopogoda/main/do-i-posle/Do-i-posle-0.5-build8.apk)
 
 Прошлые версии лежат в папке `backup`.
 
